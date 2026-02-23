@@ -1,0 +1,288 @@
+%% start of file `template.tex'.
+%% Copyright 2006-2015 Xavier Danaux (xdanaux@gmail.com), 2020-2022 moderncv maintainers (github.com/moderncv).
+%
+% This work may be distributed and/or modified under the
+% conditions of the LaTeX Project Public License version 1.3c,
+% available at http://www.latex-project.org/lppl/.
+
+
+\documentclass[10pt,a4paper,sans]{moderncv}        % possible options include font size ('10pt', '11pt' and '12pt'), paper size ('a4paper', 'letterpaper', 'a5paper', 'legalpaper', 'executivepaper' and 'landscape') and font family ('sans' and 'roman')
+\usepackage{xcolor}
+\usepackage{graphicx}
+
+% moderncv themes
+\moderncvcolor{blue}
+\moderncvstyle[details]{casual}                             % style options are 'casual' (default), 'classic', 'banking', 'oldstyle' and 'fancy'
+
+% adjust the page margins
+\usepackage[scale=0.75]{geometry}
+\setlength{\footskip}{136.00005pt}                 % depending on the amount of information in the footer, you need to change this value. comment this line out and set it to the size given in the warning
+%\setlength{\hintscolumnwidth}{3cm}                % if you want to change the width of the column with the dates
+%\setlength{\makecvheadnamewidth}{10cm}            % for the 'classic' style, if you want to force the width allocated to your name and avoid line breaks. be careful though, the length is normally calculated to avoid any overlap with your personal info; use this at your own typographical risks...
+
+\ifxetexorluatex
+  \usepackage{fontspec}
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Ligatures=TeX}
+  \setmainfont{Latin Modern Roman}
+  \setsansfont{Latin Modern Sans}
+  \setmonofont{Latin Modern Mono}
+  \setmathfont{Latin Modern Math}
+\else
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\fi
+
+% document language
+\usepackage[english]{babel}
+
+\setlength{\cvitemsep}{0.6em}
+
+% personal data
+\name{Emre}{Arapcic-Uevak}
+\title{Curriculum vitae}                               % optional, remove / comment the line if not wanted
+\phone[mobile]{+387~61~630~640}                   % optional, remove / comment the line if not wanted; the optional "type" of the phone can be "mobile" (default), "fixed" or "fax"
+\email{EmreArapcicUevak@gmail.com}                               % optional, remove / comment the line if not wanted
+\address{Bulevar Mese Selimovica 81A}{Sarajevo 71000}{Bosnia and Herzegovina}
+\born{14 December 2002}
+%\homepage{}                         % optional, remove / comment the line if not wanted
+
+% Social icons
+\social[github]{EmreArapcicUevak}                              % optional, remove / comment the line if not wanted
+
+
+\photo[70pt][0.7pt]{picture.jpg}                       % optional, remove / comment the line if not wanted; '64pt' is the height the picture must be resized to, 0.4pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file
+
+
+% bibliography adjustments (only useful if you make citations in your resume, or print a list of publications using BibTeX)
+%   to show numerical labels in the bibliography (default is to show no labels)
+%\makeatletter\renewcommand*{\bibliographyitemlabel}{\@biblabel{\arabic{enumiv}}}\makeatother
+\renewcommand*{\bibliographyitemlabel}{[\arabic{enumiv}]}
+%   to redefine the bibliography heading string ("Publications")
+%\renewcommand{\refname}{Articles}
+
+% bibliography with mutiple entries
+%\usepackage{multibib}
+%\newcites{book,misc}{{Books},{Others}}
+
+\newcommand{\inprogress}{(In progress)}
+%----------------------------------------------------------------------------------
+%            content
+%----------------------------------------------------------------------------------
+\begin{document}
+  \makecvtitle
+  %===== Education ==========================================================
+\section{Education}
+\cventry{2022--Present}
+  {B.Sc. in Computer Science and Engineering}
+  {International University of Sarajevo (IUS)}
+  {Sarajevo, Bosnia and Herzegovina}
+  {Expected Graduation: June 2026}
+  {CGPA: 3.65/4.00 | Dean's Honor List (Fall 2023, Spring 2024)\newline{}Key coursework: Calculus I-III, Numerical Analysis, Probability \& Statistics, Statistical Modeling, Computer Architecture, Digital Design, Operating Systems, Algorithms \& Data Structures, Theory of Computation.}
+
+\cventry{2021--2022}
+  {Undergraduate Studies, Electrical Engineering (Automation and Robotics)}
+  {University of Tuzla}
+  {Tuzla, Bosnia and Herzegovina}
+  {}
+  {}
+
+\cventry{2017--2021}
+  {Computer Technician Diploma}
+  {JU Mješovita Elektrotehnička Škola Tuzla}
+  {Tuzla, Bosnia and Herzegovina}
+  {}
+  {Specialization in computer systems, programming, and electronics.}
+
+%===== Research Interests =================================================
+\section{Research Interests}
+\cvitem{}{Artificial Intelligence, Computational Mathematics, Numerical Optimization, Operational Research, Symplectic Algorithms for Control, Embedded Systems, GPU-Accelerated Computing}
+
+%===== Internships ========================================================
+\section{Internships}
+\addvspace{0.6em}
+
+\cventry{2025}
+  {Network Search Agent Intern}
+  {KODEKS d.o.o. (Clinical Center of the University of Sarajevo)}
+  {Sarajevo, Bosnia and Herzegovina}
+  {}
+  {Developed network automation software. Built an online search agent to find any desired end device based on its attributes from any initial guess, utilizing dynamic routing protocols as a heuristic for picking the next action.}
+
+%===== Projects ===========================================================
+\section{Projects}
+\addvspace{0.6em}
+
+\cventry{2025--Present}
+  {Sarajevo Apartment Price Prediction \inprogress}
+  {Machine Learning Course Project}
+  {International University of Sarajevo}
+  {}
+  {Applying machine learning techniques to predict apartment rental and sale prices in Sarajevo. Covering the complete ML pipeline from problem definition and data collection to feature engineering, model development, and evaluation.}
+
+\addvspace{0.6em}
+
+\cventry{2025--Present}
+  {Symplectic Algorithms for Optimal Control \inprogress}
+  {Research Assistant}
+  {IUS / UPC, Spain}
+  {}
+  {Developing and testing symplectic numerical algorithms for optimal-control problems. Implemented simulations of an inverted-pendulum-spring system in Julia to analyze algorithmic stability and energy conservation. Planned presentation at 10th ECCOMAS Congress 2026.}
+
+\addvspace{0.6em}
+
+\cventry{2025}
+  {AIMA Toolkit (Python Package)}
+  {Personal Project — GitHub | PyPI}
+  {}
+  {}
+  {Developed a comprehensive toolkit implementing algorithms from Artificial Intelligence: A Modern Approach. Implemented informed/uninformed search across various environments and complete CSP formulations.}
+
+\addvspace{0.6em}
+
+\cventry{2025}
+  {Disjoint Pattern Database Heuristic for N-Puzzle}
+  {Personal Project — GitHub}
+  {}
+  {}
+  {Demonstrated AIMA Toolkit capabilities. Implemented admissible disjoint pattern database heuristics to improve A* search efficiency, optimizing time and memory complexity.}
+
+\addvspace{0.6em}
+
+\cventry{2025}
+  {Constraint-Based Sudoku Solver}
+  {Personal Project — GitHub}
+  {}
+  {}
+  {Built a generalized CSP solver using the AIMA toolkit for Sudoku variants using backtracking, forward checking, and constraint propagation (MAC) with MRV and Degree heuristics.}
+
+\addvspace{0.6em}
+
+\cventry{2025}
+  {STM32 Game Boy Emulator}
+  {Embedded Systems Course Project — GitHub}
+  {International University of Sarajevo}
+  {}
+  {Implemented a Game Boy emulator on an STM32F411RE microcontroller. Developed low-level SPI drivers for SD card and TFT display from scratch. Designed a custom instruction interpreter to execute original Game Boy machine code.}
+
+\addvspace{0.6em}
+
+\cventry{2025}
+  {A Statistical Analysis of Public Tram Transportation}
+  {Statistical Modeling Course Project}
+  {International University of Sarajevo}
+  {}
+  {Designed and conducted a real-world statistical study evaluating GRAS tram service claims. Analyzed data using Python (pandas, scipy, statsmodels) and performed hypothesis testing and power analysis.}
+
+\addvspace{0.6em}
+
+\cventry{2024}
+  {CLI Code Editor in C}
+  {Operating Systems Course Project — GitHub}
+  {International University of Sarajevo}
+  {}
+  {Developed a terminal-based text editor with low-level buffer management, command parsing, and screen rendering. Demonstrated proficiency in Unix terminal I/O handling.}
+
+\addvspace{0.6em}
+
+\cventry{2022}
+  {CodeLab Notes — Code Editor (C++/Qt)}
+  {Team Project — GitHub}
+  {International University of Sarajevo}
+  {}
+  {Built a lightweight graphical code editor from scratch using Qt Framework. Implemented syntax highlighting, file I/O operations, and simple IntelliSense.}
+
+%===== Achievements =======================================================
+\section{Achievements}
+\cventry{2026}
+  {Presenter (Planned) – 10th ECCOMAS Congress}
+  {Munich, Germany}
+  {}
+  {}
+  {Presentation of symplectic algorithm results for optimal control problem.}
+
+\cventry{2025}
+  {2\textsuperscript{nd} Place – Hub AI Hackathon "Hack the Disability"}
+  {Hub AI Foundation}
+  {Sarajevo, Bosnia and Herzegovina}
+  {}
+  {Co-mentored high school team to prototype an assistive glove translating sign language into speech.}
+
+\cventry{2024}
+  {Participant – 9th ECCOMAS Congress}
+  {Lisbon, Portugal}
+  {}
+  {}
+  {}
+
+\cventry{2024}
+  {1\textsuperscript{st} Place – EDIT IT Summer School}
+  {Bosnia / Serbia / Slovenia}
+  {}
+  {}
+  {Led winning team project for chatbot NLU model design and deployment.}
+
+\cventry{2023--2024}
+  {Dean's Honor List}
+  {International University of Sarajevo}
+  {Sarajevo, Bosnia and Herzegovina}
+  {}
+  {Recognized for outstanding academic performance in the Fall 2023 and Spring 2024 semesters.}
+
+\cventry{2022}
+  {1\textsuperscript{st} Place – IUS Hackathon}
+  {International University of Sarajevo}
+  {Sarajevo, Bosnia and Herzegovina}
+  {}
+  {Awarded first place as a first-year student team competing against senior years.}
+
+\cventry{2021}
+  {Recognition for Environmental Science Presentation}
+  {EKOSOL/CPCD}
+  {Tuzla, Bosnia and Herzegovina}
+  {}
+  {Presented on the inner workings of environmental sensors used to detect air pollution.}
+
+\cventry{2021}
+  {Microsoft Technology Associate (MTA)}
+  {Certificate}
+  {}
+  {}
+  {Introduction to Programming using JavaScript.}
+
+\cventry{2020}
+  {1\textsuperscript{st} Place – coDEFault Teams Competition}
+  {Meet and Code / UPINITK}
+  {Tuzla, Bosnia and Herzegovina}
+  {}
+  {Won first place in a regional high school programming competition focused on C++.}
+
+\cventry{2020}
+  {2\textsuperscript{nd} Place – coDEFault League Competition}
+  {Meet and Code / UPINITK}
+  {Tuzla, Bosnia and Herzegovina}
+  {}
+  {Second place in the individual category solving competitive programming problems in C/C++.}
+
+\cventry{2018}
+  {Integrative Complexity Certificate}
+  {University of Cambridge / IC Thinking}
+  {Tuzla, Bosnia and Herzegovina}
+  {}
+  {Completed a program on critical thinking, meta-cognition, empathy, and creative problem-solving.}
+
+%===== Languages ==========================================================
+\section{Languages}
+\cventry{}{\textbf{Bosnian / Croatian / Serbian} (Native / Bilingual)}{}{}{}{}
+\cventry{}{\textbf{English} (C1 - Professional Working Proficiency)}{}{}{}{}
+\cventry{}{\textbf{German} (A1 - Beginner)}{}{}{}{}
+
+%===== Technical Skills ===================================================
+\section{Technical Skills}
+\cvitem{Programming Languages}{Python, C/C++, Julia}
+\cvitem{Frameworks \& Tools}{PyTorch, NumPy, Pandas, Matplotlib, Seaborn, Git, LaTeX, JetBrains IDEs, VS Code}
+\cvitem{Specialized Knowledge}{Embedded Systems (STM32), Numerical Analysis \& Simulation, Artificial Intelligence, Statistical Modeling, Data Science}
+\cvitem{Operating Systems}{macOS, Linux, Windows}
+\end{document}
+%% end of file `template.tex'.
+
