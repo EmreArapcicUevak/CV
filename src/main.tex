@@ -35,6 +35,7 @@
 
 % document language
 \usepackage[english]{babel}
+\usepackage{hyperref}
 
 \setlength{\cvitemsep}{0.6em}
 
@@ -85,7 +86,7 @@
   {University of Tuzla}
   {Tuzla, Bosnia and Herzegovina}
   {}
-  {}
+  {Discontinued, transfer to another university/degree progr.}
 
 \cventry{2017--2021}
   {Computer Technician Diploma}
@@ -103,91 +104,85 @@
 \addvspace{0.6em}
 
 \cventry{2025}
-  {Network Search Agent Intern}
-  {KODEKS d.o.o. (Clinical Center of the University of Sarajevo)}
+  {Network Engineering Intern}
+  {KODEKS d.o.o. (Clinical Center of the University of Sarajevo) - \href{https://github.com/EmreArapcicUevak/Internship-Report-CS370/blob/main/src/main.pdf}{\textbf{Internship Report}}}
   {Sarajevo, Bosnia and Herzegovina}
   {}
   {Developed network automation software. Built an online search agent to find any desired end device based on its attributes from any initial guess, utilizing dynamic routing protocols as a heuristic for picking the next action.}
 
-%===== Projects ===========================================================
-\section{Projects}
-\addvspace{0.6em}
+
+  \newpage
+%===== Research and Academic Projects =====================================
+\section{Research and Academic Projects}
 
 \cventry{2025--Present}
-  {Sarajevo Apartment Price Prediction \inprogress}
-  {Machine Learning Course Project}
+  {Research Assistant - Symplectic Algorithms for Optimal Control}
+  {with Dr. Nima Rabiei (IUS) and Prof. José J. Muñoz (UPC, Spain)}
+  {Sarajevo / Barcelona}
+  {}
+  {Developing and testing symplectic numerical algorithms for optimal-control problems. Implemented simulations of an inverted-pendulum-spring system in Julia to analyze algorithmic stability and energy conservation. Planned presentation at the 10th ECCOMAS Congress 2026 (Munich).}
+
+\cventry{2025--2026}
+  {Machine Learning Sarajevo Apartment Price Prediction Project}
+  {Course Project Introduction to Machine Learning (EE418)}
   {International University of Sarajevo}
   {}
-  {Applying machine learning techniques to predict apartment rental and sale prices in Sarajevo. Covering the complete ML pipeline from problem definition and data collection to feature engineering, model development, and evaluation.}
-
-\addvspace{0.6em}
+  {Completed course project focused on applying machine learning techniques to predict apartment rental and sale prices in Sarajevo. The project helped guide me through the complete ML pipeline from problem definition and data collection to feature engineering, model development, and evaluation. \href{https://github.com/EmreArapcicUevak/EE418-Introduction-to-Machine-Learning-Project/blob/ProjectReport/ProjectReport/report.pdf}{\texttt{View project report on GitHub.}}}
 
 \cventry{2025--Present}
-  {Symplectic Algorithms for Optimal Control \inprogress}
-  {Research Assistant}
-  {IUS / UPC, Spain}
-  {}
-  {Developing and testing symplectic numerical algorithms for optimal-control problems. Implemented simulations of an inverted-pendulum-spring system in Julia to analyze algorithmic stability and energy conservation. Planned presentation at 10th ECCOMAS Congress 2026.}
-
-\addvspace{0.6em}
-
-\cventry{2025}
   {AIMA Toolkit (Python Package)}
-  {Personal Project — GitHub | PyPI}
+  {Self-initiated Project - \href{https://github.com/EmreArapcicUevak/aima-toolkit/tree/main}{GitHub} | \href{https://pypi.org/project/aima-toolkit/}{PyPI}}
   {}
   {}
-  {Developed a comprehensive toolkit implementing algorithms from Artificial Intelligence: A Modern Approach. Implemented informed/uninformed search across various environments and complete CSP formulations.}
-
-\addvspace{0.6em}
+  {Developed a comprehensive toolkit implementing algorithms from Artificial Intelligence: A Modern Approach (4th Ed.). Implemented informed and uninformed search across deterministic, nondeterministic, fully, partially, and non-observable (sensorless) environments, for both offline and online agent formulations. Included complete CSP formulations and a suite of local search algorithms. Recently started work on adverserial search algorithms}
 
 \cventry{2025}
   {Disjoint Pattern Database Heuristic for N-Puzzle}
-  {Personal Project — GitHub}
+  {Individual Project - \href{https://github.com/EmreArapcicUevak/N-puzzle-Solver}{GitHub}}
   {}
   {}
-  {Demonstrated AIMA Toolkit capabilities. Implemented admissible disjoint pattern database heuristics to improve A* search efficiency, optimizing time and memory complexity.}
-
-\addvspace{0.6em}
+  {Demonstrated the capabilities of the AIMA Toolkit through a focused side project. Implemented admissible disjoint pattern database heuristics to improve A* search efficiency. Focused on optimizing time and memory complexity in heuristic search.}
 
 \cventry{2025}
   {Constraint-Based Sudoku Solver}
-  {Personal Project — GitHub}
+  {Individual Project - \href{https://github.com/EmreArapcicUevak/sudoku-all-in-one}{GitHub}}
   {}
   {}
-  {Built a generalized CSP solver using the AIMA toolkit for Sudoku variants using backtracking, forward checking, and constraint propagation (MAC) with MRV and Degree heuristics.}
+  {Built a generalized CSP solver, with the aforementioned AIMA toolkit, for Sudoku variants using backtracking, forward checking, and constraint propagation (MAC) with MRV and Degree heuristics.}
 
-\addvspace{0.6em}
+\cventry{2025}
+  {Network Search Agent for Hospital Topology Mapping}
+  {Internship - KODEKS d.o.o. (Clinical Center of the University of Sarajevo)}
+  {Sarajevo, Bosnia and Herzegovina}
+  {}
+  {Developed network automation software under the guidance and supervision of my mentor Mr. Haris Islamović. Most of my time was dedicated to the development of an online search agent that was made to be able to find any desired end device, based on its attributes, from any initial guess; Utilizing dynamic routing protocols as a heuristic for picking the next action.}
 
+\cventry{2025}
+  {A Statistical Analysis of Public Tram Transportation in Sarajevo}
+  {Course Project Statistical Modeling (MATH 306)}
+  {International University of Sarajevo}
+  {}
+  {Designed and conducted a real-world statistical study evaluating GRAS tram service claims. Collected and analyzed data using Python (pandas, scipy, statsmodels), performed hypothesis tests and power analysis, and visualized results demonstrating no significant difference in wait times between rush and off-peak hours. \href{https://github.com/EmreArapcicUevak/StatisticalModelingProjectReport/blob/main/TramAnalysis.pdf}{\texttt{View full report on GitHub.}}}
+
+%===== Systems and Embedded Projects ======================================
+\section{Systems and Embedded Projects}
 \cventry{2025}
   {STM32 Game Boy Emulator}
-  {Embedded Systems Course Project — GitHub}
+  {Embedded Systems Course Project - GitHub}
   {International University of Sarajevo}
   {}
-  {Implemented a Game Boy emulator on an STM32F411RE microcontroller. Developed low-level SPI drivers for SD card and TFT display from scratch. Designed a custom instruction interpreter to execute original Game Boy machine code.}
-
-\addvspace{0.6em}
-
-\cventry{2025}
-  {A Statistical Analysis of Public Tram Transportation}
-  {Statistical Modeling Course Project}
-  {International University of Sarajevo}
-  {}
-  {Designed and conducted a real-world statistical study evaluating GRAS tram service claims. Analyzed data using Python (pandas, scipy, statsmodels) and performed hypothesis testing and power analysis.}
-
-\addvspace{0.6em}
+  {Implemented a Game Boy emulator on an STM32F411RE microcontroller. Developed low-level SPI drivers for SD card and TFT display communication entirely from scratch, referencing physical layer documentation to ensure protocol compliance. Designed a custom instruction interpreter to execute original Game Boy machine code directly on embedded hardware.}
 
 \cventry{2024}
   {CLI Code Editor in C}
-  {Operating Systems Course Project — GitHub}
+  {Operating Systems Course Project - GitHub}
   {International University of Sarajevo}
   {}
   {Developed a terminal-based text editor with low-level buffer management, command parsing, and screen rendering. Demonstrated proficiency in Unix terminal I/O handling.}
 
-\addvspace{0.6em}
-
 \cventry{2022}
-  {CodeLab Notes — Code Editor (C++/Qt)}
-  {Team Project — GitHub}
+  {CodeLab Notes - Code Editor (C++/Qt)}
+  {Team Project - GitHub}
   {International University of Sarajevo}
   {}
   {Built a lightweight graphical code editor from scratch using Qt Framework. Implemented syntax highlighting, file I/O operations, and simple IntelliSense.}
@@ -195,42 +190,49 @@
 %===== Achievements =======================================================
 \section{Achievements}
 \cventry{2026}
-  {Presenter (Planned) – 10th ECCOMAS Congress}
+  {Presenter 10th ECCOMAS Congress 2026}
+  {(Planned) European Congress on Computational Methods in Applied Sciences and Engineering}
   {Munich, Germany}
   {}
-  {}
-  {Presentation of symplectic algorithm results for optimal control problem.}
+  {Presentation of aforementioned symplectic algorithm results for optimal control problem.}
 
 \cventry{2025}
-  {2\textsuperscript{nd} Place – Hub AI Hackathon "Hack the Disability"}
+  {2\textsuperscript{nd} Place - Hub AI Hackathon "Hack the Disability"}
   {Hub AI Foundation}
   {Sarajevo, Bosnia and Herzegovina}
   {}
   {Co-mentored high school team to prototype an assistive glove translating sign language into speech.}
 
 \cventry{2024}
-  {Participant – 9th ECCOMAS Congress}
+  {Participant - 9th ECCOMAS Congress}
+  {European Congress on Computational Methods in Applied Sciences and Engineering}
   {Lisbon, Portugal}
-  {}
   {}
   {}
 
 \cventry{2024}
-  {1\textsuperscript{st} Place – EDIT IT Summer School}
-  {Bosnia / Serbia / Slovenia}
-  {}
+  {1\textsuperscript{st} Place EDIT IT Summer School}
+  {"Neural Language Understanding in Chatbot Applications" Project}
+  {Bosnia and Herzegovina / Serbia / Slovenia}
   {}
   {Led winning team project for chatbot NLU model design and deployment.}
 
-\cventry{2023--2024}
-  {Dean's Honor List}
+\cventry{2024}
+  {Dean's Honor List - Spring Semester}
   {International University of Sarajevo}
   {Sarajevo, Bosnia and Herzegovina}
   {}
-  {Recognized for outstanding academic performance in the Fall 2023 and Spring 2024 semesters.}
+  {Recognized for outstanding academic performance in the B.Sc. Computer Science and Engineering program.}
+
+\cventry{2023}
+  {Dean's Honor List - Fall Semester}
+  {International University of Sarajevo}
+  {Sarajevo, Bosnia and Herzegovina}
+  {}
+  {Awarded for exceptional GPA and academic excellence in the B.Sc. Computer Science and Engineering program.}
 
 \cventry{2022}
-  {1\textsuperscript{st} Place – IUS Hackathon}
+  {1\textsuperscript{st} Place IUS Hackathon}
   {International University of Sarajevo}
   {Sarajevo, Bosnia and Herzegovina}
   {}
@@ -238,44 +240,44 @@
 
 \cventry{2021}
   {Recognition for Environmental Science Presentation}
-  {EKOSOL/CPCD}
+  {EKOSOL/CPCD/Project "Misli o Prirodi" (Think of Nature)}
   {Tuzla, Bosnia and Herzegovina}
   {}
-  {Presented on the inner workings of environmental sensors used to detect air pollution.}
+  {Received recognition for presenting on the principles and inner workings of environmental sensors which are used to detect air pollution, including particulate matter (PM2.5 and PM10), carbon dioxide, and other pollutants.}
 
 \cventry{2021}
   {Microsoft Technology Associate (MTA)}
-  {Certificate}
+  {Certificate in Introduction to Programming using JavaScript}
   {}
   {}
-  {Introduction to Programming using JavaScript.}
+  {Earned certification prior to formal coursework through self-study.}
 
 \cventry{2020}
-  {1\textsuperscript{st} Place – coDEFault Teams Competition}
+  {1\textsuperscript{st} Place - coDEFault Teams Competition}
   {Meet and Code / UPINITK}
   {Tuzla, Bosnia and Herzegovina}
   {}
-  {Won first place in a regional high school programming competition focused on C++.}
+  {Won first place as part of the "ETS" team in a regional high school programming competition focused on C++ problem-solving and software engineering.}
 
 \cventry{2020}
-  {2\textsuperscript{nd} Place – coDEFault League Competition}
+  {2\textsuperscript{nd} Place - coDEFault League Competition}
   {Meet and Code / UPINITK}
   {Tuzla, Bosnia and Herzegovina}
   {}
-  {Second place in the individual category solving competitive programming problems in C/C++.}
+  {Achieved second place in the individual category of a regional programming competition solving competitive programming problems in C/C++.}
 
 \cventry{2018}
   {Integrative Complexity Certificate}
-  {University of Cambridge / IC Thinking}
+  {IC Thinking (Cambridge) - University of Cambridge}
   {Tuzla, Bosnia and Herzegovina}
   {}
-  {Completed a program on critical thinking, meta-cognition, empathy, and creative problem-solving.}
+  {Completed a six-session program on critical thinking, meta-cognition, empathy, and creative problem-solving, organized by IC Thinking (Cambridge) and supported by USAID and the UK Government.}
 
 %===== Languages ==========================================================
 \section{Languages}
-\cventry{}{\textbf{Bosnian / Croatian / Serbian} (Native / Bilingual)}{}{}{}{}
-\cventry{}{\textbf{English} (C1 - Professional Working Proficiency)}{}{}{}{}
-\cventry{}{\textbf{German} (A1 - Beginner)}{}{}{}{}
+\cventry{}{\textbf{Bosnian} (Native)}{}{}{}{Croatian and Serbian included at native, or close to native, proficiency.}
+\cventry{}{\textbf{English} (C1)}{}{}{}{Professional working proficiency.}
+\cventry{}{\textbf{German} (A2)}{}{}{}{Beginner level, currently learning.}
 
 %===== Technical Skills ===================================================
 \section{Technical Skills}
